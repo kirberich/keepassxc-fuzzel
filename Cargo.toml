@@ -1,0 +1,16 @@
+[package]
+name = "keepassxc-fuzzel"
+version = "0.1.0"
+edition = "2024"
+description = "Fuzzel-based KeePassXC launcher with a resident unlocked daemon"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["cargo", "derive"] }
+keepass = "0.18.5"
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+signal-hook = "0.3"
+strsim = "0.11"
+totp-rs = { version = "6", default-features = false, features = ["std", "steam", "zeroize"] }
+url = "2"
+zeroize = "1"
